@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-22T07:38:10 IST" name="Suite" finished-at="2026-04-22T07:38:11 IST" duration-ms="855">
+    <groups>
+    </groups>
+    <test started-at="2026-04-22T07:38:10 IST" name="Test" finished-at="2026-04-22T07:38:11 IST" duration-ms="855">
+      <class name="FirstPack1226.Registration">
+        <test-method signature="EmailFormatValidation()[pri:0, instance:FirstPack1226.Registration@77102b91]" started-at="2026-04-22T07:38:10 IST" name="EmailFormatValidation" finished-at="2026-04-22T07:38:11 IST" duration-ms="463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EmailFormatValidation -->
+        <test-method signature="InputFieldFunctionality()[pri:0, instance:FirstPack1226.Registration@77102b91]" started-at="2026-04-22T07:38:11 IST" name="InputFieldFunctionality" finished-at="2026-04-22T07:38:11 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InputFieldFunctionality -->
+        <test-method signature="PasswordPolicyValidation()[pri:0, instance:FirstPack1226.Registration@77102b91]" started-at="2026-04-22T07:38:11 IST" name="PasswordPolicyValidation" finished-at="2026-04-22T07:38:11 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PasswordPolicyValidation -->
+      </class> <!-- FirstPack1226.Registration -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+  <suite started-at="2026-04-22T07:38:11 IST" name="Suite (1)" finished-at="2026-04-22T07:38:12 IST" duration-ms="100">
+    <groups>
+    </groups>
+    <test started-at="2026-04-22T07:38:11 IST" name="Test" finished-at="2026-04-22T07:38:12 IST" duration-ms="100">
+      <class name="ThirdPack1226.HomePage">
+        <test-method signature="BannerFunctionality()[pri:0, instance:ThirdPack1226.HomePage@40238dd0]" started-at="2026-04-22T07:38:11 IST" name="BannerFunctionality" finished-at="2026-04-22T07:38:11 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BannerFunctionality -->
+        <test-method signature="EmptySearch()[pri:0, instance:ThirdPack1226.HomePage@40238dd0]" started-at="2026-04-22T07:38:11 IST" name="EmptySearch" finished-at="2026-04-22T07:38:11 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EmptySearch -->
+        <test-method signature="NavigationMenue()[pri:0, instance:ThirdPack1226.HomePage@40238dd0]" started-at="2026-04-22T07:38:11 IST" name="NavigationMenue" finished-at="2026-04-22T07:38:11 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NavigationMenue -->
+        <test-method signature="SearchBar()[pri:0, instance:ThirdPack1226.HomePage@40238dd0]" started-at="2026-04-22T07:38:11 IST" name="SearchBar" finished-at="2026-04-22T07:38:11 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchBar -->
+      </class> <!-- ThirdPack1226.HomePage -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite (1) -->
+  <suite started-at="2026-04-22T07:38:11 IST" name="Suite (0)" finished-at="2026-04-22T07:38:11 IST" duration-ms="85">
+    <groups>
+    </groups>
+    <test started-at="2026-04-22T07:38:11 IST" name="Test" finished-at="2026-04-22T07:38:11 IST" duration-ms="85">
+      <class name="SecondPack1226.Login">
+        <test-method signature="OTPVerification()[pri:0, instance:SecondPack1226.Login@531f4093]" started-at="2026-04-22T07:38:11 IST" name="OTPVerification" finished-at="2026-04-22T07:38:11 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OTPVerification -->
+        <test-method signature="SubmitDisabled()[pri:0, instance:SecondPack1226.Login@531f4093]" started-at="2026-04-22T07:38:11 IST" name="SubmitDisabled" finished-at="2026-04-22T07:38:11 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitDisabled -->
+        <test-method signature="UserCredentials()[pri:0, instance:SecondPack1226.Login@531f4093]" started-at="2026-04-22T07:38:11 IST" name="UserCredentials" finished-at="2026-04-22T07:38:11 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UserCredentials -->
+      </class> <!-- SecondPack1226.Login -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite (0) -->
+  <suite started-at="2026-04-22T07:38:12 IST" name="Master Suite" finished-at="2026-04-22T07:38:12 IST" duration-ms="0">
+    <groups>
+    </groups>
+  </suite> <!-- Master Suite -->
+</testng-results>
